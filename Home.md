@@ -2,23 +2,26 @@
 
 ## 趣旨
 
-本リポジトリは、Free Software Foundation Europeの Matthias Kirshnerさん(イラスト：Sandra Brandstätterさん)作の絵本である [Ada and Zangemann](https://fsfe.org/activities/ada-zangemann/)の日本語翻訳プロジェクトにかかわる議論・作業全般を取り扱います。
+本リポジトリは、Free Software Foundation Europeの Matthias Kirshnerさん作(イラストはSandra Brandstätterさん)の絵本である
+[Ada and Zangemann](https://fsfe.org/activities/ada-zangemann/)の日本語翻訳プロジェクトにかかわる議論・作業全般を取り扱います。
 
-* 原典情報
-   * Project home
-       * https://fsfe.org/activities/ada-zangemann/
-   * git repository
-       * https://git.fsfe.org/FSFE/ada-zangemann
-   * 参考
-       * ドイツ語版
-           * https://dpunkt.de/produkt/ada-und-zangemann/?ref=10022
-       * 英語版
-           * https://nostarch.com/ada-zangemann
-       * フランス語版
-           * https://cfeditions.com/ada/
-           * https://ada-lelivre.fr/ (オンライン版)
-       * イタリア語版
-           * https://streetlib.co/isbn-9791222461823
+本趣旨にご賛同いただけ、後述の決めごとに承諾いただける方の参加を歓迎します。
+
+## 原典情報
+* Project home
+    * https://fsfe.org/activities/ada-zangemann/
+* git repository
+    * https://git.fsfe.org/FSFE/ada-zangeman
+* 各国語版出版物
+    * ドイツ語版
+        * https://dpunkt.de/produkt/ada-und-zangemann/?ref=10022
+    * 英語版
+        * https://nostarch.com/ada-zangemann
+    * フランス語版
+        * https://cfeditions.com/ada/
+        * https://ada-lelivre.fr/ (オンライン版)
+    * イタリア語版
+        * https://streetlib.co/isbn-9791222461823
 
 ## 目標
 
@@ -37,7 +40,7 @@
 ## 決めごと
 
 * 成果のライセンス
-    * 翻訳文、レビュー結果は、オリジナルのライセンスに従い、CC-BY-SA 4.0 とします。
+    * 翻訳文、レビュー結果は、オリジナルのライセンスに従い、[CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) とします。
         * コントリビュータ(翻訳者、査読者ほか)はCC-BY-SA 4.0に同意するものとします。
 * 翻訳の原典
     * 英語版を翻訳の原典とします
