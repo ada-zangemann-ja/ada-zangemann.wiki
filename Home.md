@@ -48,10 +48,14 @@
 
 ## コントリビュータ
 
+コントリビューションの意思表示をされた方は、本repositoryのorganizationに追加します。
+
+
 以下、github account
 
 * @thatsdone (代表者)
-* ...
+* 一覧は https://github.com/orgs/ada-zangemann-ja/people を参照
+ 
 
 
 
