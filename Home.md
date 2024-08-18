@@ -11,7 +11,7 @@
 * Project home
     * https://fsfe.org/activities/ada-zangemann/
 * git repository
-    * https://git.fsfe.org/FSFE/ada-zangeman
+    * https://git.fsfe.org/FSFE/ada-zangemann
 * 各国語版出版物
     * ドイツ語版
         * https://dpunkt.de/produkt/ada-und-zangemann/?ref=10022
