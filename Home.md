@@ -57,7 +57,14 @@
         * [フランス語版Wikipediaを日本語にgoogleする](https://fr-m-wikipedia-org.translate.goog/wiki/Ada_&_Zangemann?_x_tr_sl=ja&_x_tr_tl=en&_x_tr_hl=ja&_x_tr_pto=wapp&_x_tr_hist=true)とザンゲマン
 ### IT技術的なきめごと
 * 翻訳作業に使うgit repository
+    * https://github.com/ada-zangemann-ja/ada-zangemann
 * 翻訳作業に使うbranchとその運用
+    * main
+        * 本家からのmirror用。これ以外の目的には使用しない
+    * ja/main
+        * 翻訳マスタ。PRをここにmergeし、本家へのコントリビューション時にはこのrepositoryをpush&PRする。
+    * ja/chap1-thatsdone 等
+        * 翻訳作業用ブランチ。強いきめごとは設けませんが、 上記はPRに含まれる翻訳対象の章と翻訳担当者を明示的にbranch名とした例です。
 * 文字コード
     * UTF-8 とします
 * 改行コード
