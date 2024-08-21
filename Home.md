@@ -62,7 +62,7 @@
     * main
         * 本家からのmirror用。これ以外の目的には使用しない
     * ja/main
-        * 翻訳マスタ。PRをここにmergeし、本家へのコントリビューション時にはこのrepositoryをpush&PRする。
+        * 翻訳マスタ。変更は必ずPRで行い、N名以上の review approval をもってmergeする。本家へのコントリビューション時にはこのbranchをpush&PRする。
     * ja/chap1-thatsdone 等
         * 翻訳作業用ブランチ。強いきめごとは設けませんが、 上記はPRに含まれる翻訳対象の章と翻訳担当者を明示的にbranch名とした例です。
 * 文字コード
