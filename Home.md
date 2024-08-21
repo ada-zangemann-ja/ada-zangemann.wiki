@@ -7,6 +7,8 @@
 
 本趣旨にご賛同いただけ、後述の決めごとに承諾いただける方の参加を歓迎します。
 
+参加希望者は後述の連絡先にメールで連絡(github.comのユーザ名を付記のこと)、あるいは issue を作成してください。
+
 ## 原典情報
 * Project home
     * https://fsfe.org/activities/ada-zangemann/
