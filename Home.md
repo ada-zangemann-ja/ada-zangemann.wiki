@@ -55,6 +55,7 @@
     * Zangemann 英語発音ではゼンガマン、ドイツ語発音はサンゲマン
         * に聞こえます。参考：google translateによる発音 https://translate.google.com/?sl=de&tl=en&text=Zangemann&op=translate
         * [フランス語版Wikipediaを日本語にgoogleする](https://fr-m-wikipedia-org.translate.goog/wiki/Ada_&_Zangemann?_x_tr_sl=ja&_x_tr_tl=en&_x_tr_hl=ja&_x_tr_pto=wapp&_x_tr_hist=true)とザンゲマン
+
 ### IT技術的なきめごと
 * 翻訳作業に使うgit repository
     * https://github.com/ada-zangemann-ja/ada-zangemann
@@ -65,6 +66,8 @@
         * 翻訳マスタ。変更は必ずPRで行い、N名以上の review approval をもってmergeする。本家へのコントリビューション時にはこのbranchをpush&PRする。
     * ja/chap1-thatsdone 等
         * 翻訳作業用ブランチ。強いきめごとは設けませんが、 上記はPRに含まれる翻訳対象の章と翻訳担当者を明示的にbranch名とした例です。
+* commit logやmerge logで使用する言語
+    * 英語のみとします
 * 文字コード
     * UTF-8 とします
 * 改行コード
