@@ -54,7 +54,7 @@
     * Ada 英語発音(エイダ)で表記するかドイツ語発音(アーダ)で表記するか
     * Zangemann 英語発音ではゼンガマン、ドイツ語発音はサンゲマン
         * に聞こえます。参考：google translateによる発音 https://translate.google.com/?sl=de&tl=en&text=Zangemann&op=translate
-
+        * [フランス語版Wikipediaを日本語にgoogleする](https://fr-m-wikipedia-org.translate.goog/wiki/Ada_&_Zangemann?_x_tr_sl=ja&_x_tr_tl=en&_x_tr_hl=ja&_x_tr_pto=wapp&_x_tr_hist=true)とザンゲマン
 ### IT技術的なきめごと
 * 翻訳作業に使うgit repository
 * 翻訳作業に使うbranchとその運用
