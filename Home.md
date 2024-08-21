@@ -47,17 +47,17 @@
     * 翻訳文、レビュー結果は、オリジナルのライセンスに従い、[CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) とします。
         * コントリビュータ(翻訳者、査読者ほか)はCC-BY-SA 4.0に同意するものとします。
 * 翻訳の原典
-    * 英語版を翻訳の原典とします (https://git.fsfe.org/FSFE/ada-zangemann/src/branch/main/Ada_Zangemann-en.txt)
+    * [英語版](https://git.fsfe.org/FSFE/ada-zangemann/src/branch/main/Ada_Zangemann-en.txt)を翻訳の原典とします
 * ...
 
 ### 翻訳技術的なきめごと
 
 * 固有名詞の発音【要相談】
-    * Ada
+    * Ada (人名)
         * 英語発音(エイダ)で表記するかドイツ語発音(アーダ)で表記するか
-    * Zangemann
+    * Zangemann (人名)
         * [google translateによる発音](https://translate.google.com/?sl=de&tl=en&text=Zangemann&op=translate)では、英語発音ではゼンガマン、ドイツ語発音はサンゲマンに聞こえます...が、
-        * [フランス語版Wikipediaを日本語にgoogle翻訳](https://fr-m-wikipedia-org.translate.goog/wiki/Ada_&_Zangemann?_x_tr_sl=ja&_x_tr_tl=en&_x_tr_hl=ja&_x_tr_pto=wapp&_x_tr_hist=true)すると「ザンゲマン」と表記されています
+        * [フランス語版Wikipediaを日本語にgoogle翻訳](https://fr-m-wikipedia-org.translate.goog/wiki/Ada_&_Zangemann?_x_tr_sl=ja&_x_tr_tl=en&_x_tr_hl=ja&_x_tr_pto=wapp&_x_tr_hist=true)すると「ザンゲマン」と表記されるようです
 
 ### IT技術的なきめごと
 * 翻訳作業に使うgit repository
