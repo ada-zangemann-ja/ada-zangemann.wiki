@@ -45,13 +45,39 @@
     * 翻訳文、レビュー結果は、オリジナルのライセンスに従い、[CC-BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) とします。
         * コントリビュータ(翻訳者、査読者ほか)はCC-BY-SA 4.0に同意するものとします。
 * 翻訳の原典
-    * 英語版を翻訳の原典とします
+    * 英語版を翻訳の原典とします (https://git.fsfe.org/FSFE/ada-zangemann/src/branch/main/Ada_Zangemann-en.txt)
 * ...
 
-### 技術的なきめごと
+### 翻訳技術的なきめごと
+
+* 固有名詞の発音【要相談】
+    * Ada 英語発音(エイダ)で表記するかドイツ語発音(アーダ)で表記するか
+    * Zangemann 英語発音ではゼンガマン、ドイツ語発音はサンゲマン
+        * に聞こえます。参考：google translateによる発音 https://translate.google.com/?sl=de&tl=en&text=Zangemann&op=translate
+
+### IT技術的なきめごと
 * 翻訳作業に使うgit repository
 * 翻訳作業に使うbranchとその運用
-* ...
+* 文字コード
+    * UTF-8 とします
+* 改行コード
+    * LF (0x0a) とします
+* コントリビュータの表示
+    * 翻訳
+        * commit 時の Author で表示
+        * 注: 必ずしも git.fsfe.org にアカウントが存在する必要はない
+    * 査読/レビュー【要相談】
+        * 案１：Reviewed-on: <PRへのLink>
+            * https://git.fsfe.org/FSFE/ada-zangemann/commit/3d1aa575209443d96bc00f1ab610ed9b7e2b5e16 で使われている例
+        * 注: 必ずしも git.fsfe.org にアカウントが存在する必要はない
+* コントリビューションのライセンス表示
+    * 翻訳
+        * commit log に Signed-off-by: で表示
+        * 上記により CC-BY-SA 4.0 に承諾したこととする
+        * 注: 必ずしも git.fsfe.org にアカウントが存在する必要はない
+    * 査読/レビュー【要相談】
+        * 「コントリビュータの表示」と同様の議論
+
 
 ## コントリビュータ
 
