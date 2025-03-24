@@ -103,6 +103,5 @@
 * 一覧は https://github.com/orgs/ada-zangemann-ja/people を参照
  
 
-
-
-
+## 進捗状況
+* [Ada-and-Zangemann-Japanese-Translation-with-illustration-Initial-Draft.docx](https://github.com/user-attachments/files/19412511/Ada-and-Zangemann-Japanese-Translation-with-illustration-Initial-Draft.docx) (2025/03/24アップロード。この版をベースにテキスト化予定)
